@@ -12,6 +12,7 @@
 06_lesson
 06K_lesson
 07_lesson
+08_lesson
 
 Используемые технологии:
 
